@@ -15814,6 +15814,216 @@
         "Claude"
       ],
       "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1221,
+      "name": "Kevin Sweater",
+      "category": "SWAG",
+      "fileName": "1221",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Eight years old, home alone, armed in knitwear. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1222,
+      "name": "Kevin Scream",
+      "category": "GEAR",
+      "fileName": "1222",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Aftershave burns. Lesson learned. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1223,
+      "name": "Kevin Hat",
+      "category": "HEAD",
+      "fileName": "1223",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Bobble on, traps set. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1224,
+      "name": "Kevin Hair",
+      "category": "HAIR",
+      "fileName": "1224",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "The man of the house. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1225,
+      "name": "Tarantula",
+      "category": "RANDOMSHIT",
+      "fileName": "1225",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Buzz's pet got out. Don't scream. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1226,
+      "name": "Crow Bar",
+      "category": "GEAR",
+      "fileName": "1226",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Breaking in was the easy part. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1227,
+      "name": "Robber Hair",
+      "category": "HAIR",
+      "fileName": "1227",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Wet Bandit, wild hair. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1228,
+      "name": "Robber Beard",
+      "category": "BEARD",
+      "fileName": "1228",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Three days on the run, zero shaves. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1229,
+      "name": "Robber Coat",
+      "category": "SWAG",
+      "fileName": "1229",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Pockets full of somebody else's stuff. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1230,
+      "name": "Iron Burn",
+      "category": "NECK",
+      "fileName": "1230",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Look up before you pull the cord. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1231,
+      "name": "Cap Flame",
+      "category": "HEAD",
+      "fileName": "1231",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Hat on fire. Head next. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1232,
+      "name": "Blowtorch",
+      "category": "TOP",
+      "fileName": "1232",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Someone was waiting at the top of the stairs. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1233,
+      "name": "McCallister Window",
+      "category": "BACKGROUND",
+      "fileName": "1233",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Lights on, nobody home. Or is there? BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1234,
+      "name": "671 Lincoln Ave",
+      "category": "BACKGROUND",
+      "fileName": "1234",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "The address every burglar regrets. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
+    },
+    {
+      "tokenId": 1235,
+      "name": "McCallister Tree",
+      "category": "BACKGROUND",
+      "fileName": "1235",
+      "maxSupply": 100,
+      "floppy": "X-MAS 26",
+      "description": "Decorated by one very busy kid. BE REAL | BE ADRIAN | AdrianLAB by HalfxTiger",
+      "masterminds": [
+        "Adrian | HalfxTiger",
+        "Claude"
+      ],
+      "external_url": "https://adrianzero.com/"
     }
   ],
   "metadata": {
